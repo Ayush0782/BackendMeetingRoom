@@ -1,5 +1,4 @@
 package com.example.MeetingRooms.service;
-
 import com.example.MeetingRooms.repository.BookingRepository;
 import com.example.MeetingRooms.model.Booking;
 
