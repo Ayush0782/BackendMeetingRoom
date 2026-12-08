@@ -1,7 +1,5 @@
 package com.example.MeetingRooms.repository;
 
-
-
 import com.example.MeetingRooms.model.Booking;
 import org.springframework.data.jpa.repository.JpaRepository;
 
