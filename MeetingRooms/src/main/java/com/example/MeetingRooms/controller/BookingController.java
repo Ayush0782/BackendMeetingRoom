@@ -1,5 +1,4 @@
 package com.example.MeetingRooms.controller;
-
 import com.example.MeetingRooms.model.Booking;
 import com.example.MeetingRooms.dto.BookingRequest;
 import com.example.MeetingRooms.service.BookingService;
